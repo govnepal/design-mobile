@@ -37,5 +37,5 @@ mobile apps.
 |---|---|
 | Framework | Flutter vs React Native vs native Kotlin/Swift — decided by the first real app team |
 | OS support floor | Android minSdk (low-end devices dominate in Nepal) and iOS minimum |
-| Offline storage | Draft persistence + resume-by-reference across devices (§11) |
+| Offline storage | Draft persistence + resume-by-reference across devices (§12) |
 | SMS autofill | OTP retrieval APIs both platforms (otp-input spec) |
