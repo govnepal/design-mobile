@@ -19,7 +19,7 @@ mobile apps.
   (one spec per component; the mobile behavior is that spec's **Platform notes** section).
   Mobile-primary components: bottom-navigation, camera-capture, offline-banner, otp-input.
 - **Same fonts.** Noto Sans + Noto Sans Devanagari bundled from `design-assets/fonts`
-  (§9: Unicode only, weights 400/500/600, Devanagari rendering verified against the normative
+  (§5.3: Unicode only, weights 400/500/600, Devanagari rendering verified against the normative
   test cases).
 - **Same rules.** Accessibility (WCAG 2.2 AA via native APIs — TalkBack/VoiceOver), 48dp
   targets, offline-first states, and the compliance checker gates releases.
@@ -37,5 +37,5 @@ mobile apps.
 |---|---|
 | Framework | Flutter vs React Native vs native Kotlin/Swift — decided by the first real app team |
 | OS support floor | Android minSdk (low-end devices dominate in Nepal) and iOS minimum |
-| Offline storage | Draft persistence + resume-by-reference across devices (§12) |
+| Offline storage | Draft persistence + resume-by-reference across devices (§7.1) |
 | SMS autofill | OTP retrieval APIs both platforms (otp-input spec) |
